@@ -1,5 +1,16 @@
 # Anh em cùng chơi thử
 
+## Beta 5.2 — Sprite & Menu Navigation Fix
+
+Đã kiểm tra 62/62 mục catalog, 61/61 sự kiện có thể mở, 14 trang mùa, callback và rollback; 22 nhóm hồi quy Lua giả lập (200 tổ hợp lựa chọn vật phẩm). Audit mở rộng 521 định danh ứng viên qua 6 profile (3.126 lượt); đường dẫn non-ASCII của Bánh Trung Thu cháy được tìm bằng signed-byte hash. Không phát hiện thiếu tài nguyên trong tập đã kiểm tra; đây không phải chứng nhận mọi ID động hoặc hiển thị native. Owner báo đã thử bản sửa menu/icon R03 và kết quả OK; icon Túi nguyên liệu bổ sung cuối vòng chưa được kiểm tra trực tiếp trong game. Tương thích Auto, cài mới trên các nền tảng và toàn bộ sự kiện vẫn cần cộng đồng kiểm thử.
+
+1. Dùng nhân vật test, kiểm Event #38 sáu nguyên liệu; #48 bánh/đèn, #54 rượu/trà/tơ, #21 hai nến.
+2. Mở Mùa Hạ (17, 4 trang), Thu (10, 2 trang), Đông (13, 3 trang), Xuân (14, 3 trang), Kỳ duyên (8, 2 trang). Cuộn tới cuối, thử Trang trước/sau, quay lại, thoát và callback đúng STT/ID. Menu tổng quan không phân trang.
+3. Trung thu 2007: nhặt Túi nguyên liệu (1502), mở túi theo callback gốc, đối chiếu Túi bột (1503); xác nhận icon khác nhau, stacking và tiêu hao không thay đổi.
+4. Kiểm NPC đổi thưởng, trạng thái event, Auto OFF/ON nếu cần (chỉ Tết 2009; thử nghiệm). Báo phiên bản, STT, ảnh và lỗi nếu có; không sửa dữ liệu nhân vật thủ công.
+
+Các mục dưới là lịch sử; Beta 5.1 và 5.2 không cung cấp nút chỉnh tỷ lệ drop công cộng.
+
 ## Beta 5.1 — Classic Event Experience
 
 Đã kiểm tra trên đúng payload Beta 5.1: 22 nhóm kiểm thử Lua giả lập, gồm 200 tổ hợp lựa chọn vật phẩm ON/OFF, menu public/private, Relay và callback. Chưa kiểm thử native: pickup, marker, lưu qua restart, tương thích Auto thực tế và trường hợp túi đầy. Nếu có lỗi hoặc hộp bị khóa, tắt chế độ, giữ backup/log và báo lỗi; không ép mở lại. Đây vẫn là bản beta.

@@ -1,5 +1,15 @@
 # Lịch sử phát hành
 
+## Beta cộng đồng 5.2 — v1.1.0-beta.5.2 · 29/11/2026
+
+- **19 vật phẩm được chỉnh icon**: Event #38 Giáng sinh 2008 (5), #48 Trung thu 2010 (7), #54 Nhà giáo 2010 (4), #21 Tết 2009 (2), #6 Trung thu 2007 (1). 16 mapping phục hồi từ bảng lịch sử; 3 dùng SPR của vật phẩm cùng tên (hai nến và Túi nguyên liệu), không khẳng định artwork nguyên bản. Tách Túi nguyên liệu 1502 khỏi Túi bột 1503; giữ nguyên tooltip của hai món này. Sửa 5 tooltip Giáng sinh 2008.
+- **Phân trang danh sách sự kiện bên trong từng mùa/Kỳ duyên**: tối đa 5 sự kiện/trang, thứ tự cuối trang là Trang trước, Trang sau (khi có), Quay lại Tứ quý giang hồ, Kết thúc đối thoại. Menu tổng quan Tứ quý và vị trí Quản lý sự kiện hiện tại giữ nguyên Beta 5.1. Đồng bộ phân trang menu quản lý cũ, NPC Thượng Sứ Lễ Hội và sửa trả về đúng trang danh sách bản đồ.
+- Giữ nguyên ID, tên, stacking, drop, công thức, phần thưởng, 62 mục catalog / 61 sự kiện có thể mở (#02 lưu trữ, #52 HOLD). Không thêm sự kiện, không thay đổi chính sách drop/Auto Beta 5.1.
+
+Đã kiểm tra 62/62 mục catalog, 61/61 sự kiện có thể mở, 14 trang mùa, callback và rollback; 22 nhóm hồi quy Lua giả lập (200 tổ hợp lựa chọn vật phẩm). Audit mở rộng 521 định danh ứng viên qua 6 profile (3.126 lượt); đường dẫn non-ASCII của Bánh Trung Thu cháy được tìm bằng signed-byte hash. Không phát hiện thiếu tài nguyên trong tập đã kiểm tra; đây không phải chứng nhận mọi ID động hoặc hiển thị native. Owner báo đã thử bản sửa menu/icon R03 và kết quả OK; icon Túi nguyên liệu bổ sung cuối vòng chưa được kiểm tra trực tiếp trong game. Tương thích Auto, cài mới trên các nền tảng và toàn bộ sự kiện vẫn cần cộng đồng kiểm thử.
+
+- Full 288 file; Update từ đúng Beta 5.1 gồm 17 file, cả Server và Client. [Tải Beta 5.2](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/tag/v1.1.0-beta.5.2).
+
 ## Beta cộng đồng 5.1 — v1.1.0-beta.5.1 · 28/11/2026
 
 Nhằm bảo toàn trải nghiệm các sự kiện cổ điển của Võ Lâm Truyền Kỳ, từ Beta 5.1 JxCER ngừng cung cấp và hỗ trợ tính năng tùy chỉnh tỷ lệ rơi vật phẩm sự kiện trong menu công cộng. Anh em có nhu cầu sử dụng tính năng này vẫn có thể tải [Beta 5](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/tag/v1.1.0-beta.5); tính năng sẽ không còn được duy trì, sửa lỗi hoặc cập nhật trong các phiên bản tiếp theo.

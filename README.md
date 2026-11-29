@@ -4,11 +4,11 @@
 
 ![Hồi Ức Võ Lâm — JxOffline V5 Classic Events Remastered, banner minh họa của dự án](assets/readme/cover.jpg)
 
-**JxOffline V5 (by ACE) · Beta cộng đồng 5.1 — Classic Event Experience** (phiên bản phát hành: v1.1.0-beta.5.1)
+**JxOffline V5 (by ACE) · Beta cộng đồng 5.2 — Sprite & Menu Navigation Fix** (phiên bản phát hành: v1.1.0-beta.5.2)
 
 Thư mục gói addon: `cuonghappypets_cgpt`
 
-**Trạng thái dự án: bảo trì và tiếp nhận góp ý cộng đồng.** Beta 5.1 là mốc hiện tại; chưa mở đợt phát triển nội dung mới.
+**Trạng thái dự án: bảo trì và tiếp nhận góp ý cộng đồng.** Beta 5.2 là mốc hiện tại; chưa mở đợt phát triển nội dung mới.
 
 **Nền tảng JxOffline V5:** ACE và Mel.
 
@@ -22,8 +22,9 @@ Thư mục gói addon: `cuonghappypets_cgpt`
 
 **Addon là phần bổ sung sự kiện, không phải bộ game đầy đủ.** Anh em cần có JxOffline V5, V5.1 hoặc V5.2 chạy được trước khi cài.
 
-- [Bản chép trực tiếp — CGPT_1.1.0-beta.5.1_Full.zip](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/download/v1.1.0-beta.5.1/CGPT_1.1.0-beta.5.1_Full.zip): cho người mới, giải nén có thư mục cuonghappypets_cgpt.
-- [Đang chơi đúng Beta 5? Tải bản cập nhật](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/download/v1.1.0-beta.5.1/CGPT_1.1.0-beta.5.1_Update_from_beta.5.zip): 16 file (10 Server, 6 Client), kiểm PRE trước khi cài.
+- [Bản chép trực tiếp — CGPT_1.1.0-beta.5.2_Full.zip](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/download/v1.1.0-beta.5.2/CGPT_1.1.0-beta.5.2_Full.zip): cho người mới, giải nén có thư mục cuonghappypets_cgpt.
+- [Đang chơi đúng Beta 5.1? Tải bản cập nhật](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/download/v1.1.0-beta.5.2/CGPT_1.1.0-beta.5.2_Update_from_beta.5.1.zip): 17 file (11 Server, 6 Client), kiểm BASELINE và PRE trước khi cài.
+- [Beta 5.1 — bản trước](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/tag/v1.1.0-beta.5.1): bước trung gian khi đang dùng Beta 5.
 - [Beta 5 — bản lưu trữ có chỉnh tỷ lệ drop](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/tag/v1.1.0-beta.5): cũng là bước trung gian nếu đang dùng Beta 4.
 - **[Hướng dẫn chi tiết cách cài đặt, cấu hình kết nối và cập nhật addon](INSTALL.md)**.
 - **[Hướng dẫn chép file từ Windows sang server bằng WinSCP](INSTALL.md#chép-file-từ-windows-sang-server-bằng-winscp-sftp)**.
@@ -46,6 +47,12 @@ Nhờ có bản JxOffline V5 của hai bác ACE và Mel, mình cùng ông dev CG
 Các sự kiện được chia thành những nhóm lễ hội để anh em dễ tìm và chủ động trải nghiệm. Addon bổ sung **Hồi Ức Võ Lâm Lệnh**, với hai nhóm **Quản lý sự kiện** và **Quản lý tính năng** (các hoạt động nguyên bản). Khi có sự kiện đang mở, mục đầu tiên là **Quản lý sự kiện hiện tại**: đóng (ngừng săn và đổi thưởng) hoặc tạm dừng (ngừng săn, vẫn đổi thưởng). Khi không có sự kiện đang mở, mục này tự ẩn. Thích đón Tết giữa tháng Bảy hay chơi Trung Thu vào đêm giao thừa cũng được. :)))
 
 **Từ Beta2:** NPC Thượng Sứ Lễ Hội tập trung các tuyến đổi thưởng tại Tương Dương, giữa cổng Nha Môn dưới bậc thang. Các NPC và tuyến đặc thù vẫn giữ riêng. Hệ thống đổi theo số lượng bổ sung thông báo riêng về vật phẩm thực tế đã sử dụng và nhận được khi đọc được dữ liệu giao dịch.
+
+**Mới trong Beta 5.2:**
+
+- **19 vật phẩm được chỉnh icon**: Event #38 Giáng sinh 2008 (5), #48 Trung thu 2010 (7), #54 Nhà giáo 2010 (4), #21 Tết 2009 (2), #6 Trung thu 2007 (1). 16 mapping phục hồi từ bảng lịch sử; 3 dùng SPR của vật phẩm cùng tên (hai nến và Túi nguyên liệu), không khẳng định artwork nguyên bản. Tách Túi nguyên liệu 1502 khỏi Túi bột 1503; giữ nguyên tooltip của hai món này. Sửa 5 tooltip Giáng sinh 2008.
+- **Phân trang danh sách sự kiện bên trong từng mùa/Kỳ duyên**: tối đa 5 sự kiện/trang, thứ tự cuối trang là Trang trước, Trang sau (khi có), Quay lại Tứ quý giang hồ, Kết thúc đối thoại. Menu tổng quan Tứ quý và vị trí Quản lý sự kiện hiện tại giữ nguyên Beta 5.1. Đồng bộ phân trang menu quản lý cũ, NPC Thượng Sứ Lễ Hội và sửa trả về đúng trang danh sách bản đồ.
+- Giữ nguyên ID, tên, stacking, drop, công thức, phần thưởng, 62 mục catalog / 61 sự kiện có thể mở (#02 lưu trữ, #52 HOLD). Không thêm sự kiện, không thay đổi chính sách drop/Auto Beta 5.1.
 
 **Kế thừa từ Beta 5:** Beta 5 — Item Quality of Life Update: sửa 12 vật phẩm thiếu hình ảnh, chuẩn hóa xếp chồng 25 ID và biên tập 115 mô tả. STT trong Lệnh bài trùng với cẩm nang online; ID kỹ thuật không đổi.
 
@@ -87,7 +94,7 @@ Phần quan trọng nhất mình muốn chia sẻ là addon này mới được 
 
 Có sự kiện còn tương đối đầy đủ dữ liệu, nhưng cũng có sự kiện chỉ còn vài đoạn script, vài vật phẩm hoặc một bài viết cũ. Những cơ chế bị thất lạc phải được suy luận, tái tạo và chế cháo thêm để có thể hoạt động. Cái gì tìm được căn cứ thì cố gắng giữ đúng; phần chưa đủ tư liệu vẫn có thể khác với nguyên bản.
 
-Những sự kiện quen thuộc như **Trung Thu Lồng Đèn** và **Mâm Ngũ Quả** hiện đã tương đối ổn. Tuy nhiên, điều đó không có nghĩa là mọi sự kiện đã được kiểm thử gameplay đầy đủ hay phục dựng chính xác như ngày xưa. Bản beta được giữ để anh em chơi thử và góp ý. Nhóm sẽ tập trung tiếp nhận phản hồi trước khi mở lại đợt phát triển. Addon hướng đến JxOffline V5, V5.1 và V5.2 của ACE và Mel. Bản Beta 5.1 có 63 ID kỹ thuật, 62 sự kiện trong danh mục và 61 có thể mở. Trung thu PGaming (#02) được lưu trữ, giữ ghi nhận tác giả; Thép Tinh Luyện (#52) vẫn tạm khóa để kiểm tra rủi ro nhận thưởng.
+Những sự kiện quen thuộc như **Trung Thu Lồng Đèn** và **Mâm Ngũ Quả** hiện đã tương đối ổn. Tuy nhiên, điều đó không có nghĩa là mọi sự kiện đã được kiểm thử gameplay đầy đủ hay phục dựng chính xác như ngày xưa. Bản beta được giữ để anh em chơi thử và góp ý. Nhóm sẽ tập trung tiếp nhận phản hồi trước khi mở lại đợt phát triển. Addon hướng đến JxOffline V5, V5.1 và V5.2 của ACE và Mel. Bản Beta 5.2 có 63 ID kỹ thuật, 62 sự kiện trong danh mục và 61 có thể mở. Trung thu PGaming (#02) được lưu trữ, giữ ghi nhận tác giả; Thép Tinh Luyện (#52) vẫn tạm khóa để kiểm tra rủi ro nhận thưởng.
 
 Mình muốn giữ ổn định số lượng sự kiện hiện tại, tập trung sửa lỗi và điều chỉnh dựa trên trải nghiệm thực tế thay vì tiếp tục mở rộng sang những sự kiện sau năm 2010. Nếu thu xếp được thời gian, mình có thể thử khả năng tương thích với bản Võ Lâm Offline 1-click cho anh em máy yếu hơn. **Bản 1-click chưa được xác nhận tương thích**, chưa có lịch phát hành riêng.
 
@@ -108,9 +115,9 @@ Kiểm tra game gốc hoạt động bình thường trước khi cài addon CGP
 
 ## Cài đặt và đồng bộ addon
 
-**[Tải CGPT Community Beta 5.1 — bản chép trực tiếp](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/download/v1.1.0-beta.5.1/CGPT_1.1.0-beta.5.1_Full.zip)** — tải file `CGPT_1.1.0-beta.5.1_Full.zip`, không phải Source code (zip).
+**[Tải CGPT Community Beta 5.2 — bản chép trực tiếp](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/download/v1.1.0-beta.5.2/CGPT_1.1.0-beta.5.2_Full.zip)** — tải file `CGPT_1.1.0-beta.5.2_Full.zip`, không phải Source code (zip).
 
-Người mới chọn Full.zip; anh em đã cài đúng Beta 5 chọn gói Update ở đầu trang. Chỉ cần một gói phù hợp; cả hai cần cập nhật Server và Client. Nếu đang ở phiên bản cũ hơn, xem [các bản phát hành trước](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases). Nếu game có mod riêng, kiểm tra checksum trước khi ghi đè.
+Người mới chọn Full.zip; anh em đã cài đúng Beta 5.1 chọn gói Update ở đầu trang. Chỉ cần một gói phù hợp; cả hai cần cập nhật Server và Client. Nếu đang ở phiên bản cũ hơn, xem [các bản phát hành trước](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases). Nếu game có mod riêng, kiểm tra checksum trước khi ghi đè.
 
 > **[Hướng dẫn chi tiết cách cài đặt, cấu hình kết nối và cập nhật addon](INSTALL.md)** — có hướng dẫn sao lưu, chép đúng thư mục, đồng bộ Client và khôi phục khi gặp lỗi.
 >
@@ -120,7 +127,7 @@ Người mới chọn Full.zip; anh em đã cài đúng Beta 5 chọn gói Updat
 
 1. Có bộ **JxOffline V5, V5.1 hoặc V5.2 của ACE và Mel**, chơi được bình thường. Không bắt buộc nâng cấp lên V5.2. Các bản mod khác cần đối chiếu xung đột trước khi cài.
 2. Thoát game, dừng GameServer và sao lưu server, Client và dữ liệu nhân vật. Nếu sao chép cả file đĩa máy ảo, tắt hẳn môi trường Linux trước khi sao chép. Nên thử trên bản sao trước.
-3. Tải bản `CGPT_1.1.0-beta.5.1_Full.zip` từ Releases và giải nén vào thư mục riêng. Thư mục `cuonghappypets_cgpt` đã có sẵn. Nếu đang dùng đúng Beta 5, xem mục cập nhật bên dưới.
+3. Tải bản `CGPT_1.1.0-beta.5.2_Full.zip` từ Releases và giải nén vào thư mục riêng. Thư mục `cuonghappypets_cgpt` đã có sẵn. Nếu đang dùng đúng Beta 5.1, xem mục cập nhật bên dưới.
 
 ### Bước 2 — Chép file vào server và Client
 
@@ -156,7 +163,7 @@ Chỉ mở một sự kiện tại một thời điểm. [Xem hướng dẫn chu
 
 ### Cập nhật bản mới hoặc gỡ addon
 
-Từ đúng Beta 5 lên Beta 5.1, chọn gói Update, kiểm tra PRE/POST.sha256 và chép cả Server lẫn Client. Nếu đang ở Beta 4, nâng lên Beta 5 trước. Không hạ cấp bảng stack khi còn chồng vật phẩm mới chưa được xử lý an toàn; khôi phục file không hoàn tác dữ liệu nhân vật.
+Từ đúng Beta 5.1 lên Beta 5.2, chọn gói Update, kiểm tra BASELINE/PRE/POST.sha256 và chép cả Server lẫn Client. Nếu ở Beta 5, nâng lên Beta 5.1 trước; nếu ở Beta 4, nâng lên Beta 5 trước. Không hạ cấp bảng stack khi còn chồng vật phẩm mới chưa được xử lý an toàn; khôi phục file không hoàn tác dữ liệu nhân vật.
 
 - Với bản cập nhật nhỏ, sao lưu các file sẽ thay, dừng GameServer, chép đúng các file cập nhật server/client được cung cấp cho phiên bản đang dùng rồi khởi động lại. Không lấy gói cập nhật của bản khác ghép vào.
 - Nếu lỗi, dừng game và GameServer và dùng gói khôi phục đúng phiên bản hoặc bản sao lưu. Khôi phục file không hoàn tác vật phẩm, EXP hoặc tiến độ đã phát sinh; nếu cần khôi phục cả dữ liệu, dùng bản sao lưu đầy đủ.
@@ -169,6 +176,8 @@ Từ đúng Beta 5 lên Beta 5.1, chọn gói Update, kiểm tra PRE/POST.sha256
 Beta 5 đã chơi thử đại diện: Hồng Bảo Rương hiển thị và gom được chồng 72 chiếc. Bản tích hợp qua 618/618 ca hồi quy drop/menu, 100/100 ca chọn vật phẩm Tết 2009, 5/5 ca callback rương, 25/25 ca callback nhóm stacking và 200 lượt kiểm tra xác suất Đào Vạn Thọ trong Lua giả lập. Đã đối chiếu 458 ID ứng viên đang hoạt động qua 6 profile và 2 biến thể (5.496 lượt); không còn đường dẫn sprite thiếu trong tập kiểm tra. Chưa xác nhận mọi sprite render, tự gom khi nhặt, tiêu hao một đơn vị, lưu qua restart hoặc cài mới trên mọi nền tảng. Sau reload/restart, kiểm tra lại sự kiện và tỷ lệ; đã ghi nhận trường hợp về Mâm ngũ quả. #02 lưu trữ, #52 vẫn tạm khóa.
 
 Beta 5.1 đã qua 22 nhóm kiểm thử Lua giả lập, gồm 200 tổ hợp lựa chọn vật phẩm ON/OFF; tính năng Fix Bug Auto chưa được xác minh native.
+
+**Beta 5.2:** Đã kiểm tra 62/62 mục catalog, 61/61 sự kiện có thể mở, 14 trang mùa, callback và rollback; 22 nhóm hồi quy Lua giả lập (200 tổ hợp lựa chọn vật phẩm). Audit mở rộng 521 định danh ứng viên qua 6 profile (3.126 lượt); đường dẫn non-ASCII của Bánh Trung Thu cháy được tìm bằng signed-byte hash. Không phát hiện thiếu tài nguyên trong tập đã kiểm tra; đây không phải chứng nhận mọi ID động hoặc hiển thị native. Owner báo đã thử bản sửa menu/icon R03 và kết quả OK; icon Túi nguyên liệu bổ sung cuối vòng chưa được kiểm tra trực tiếp trong game. Tương thích Auto, cài mới trên các nền tảng và toàn bộ sự kiện vẫn cần cộng đồng kiểm thử.
 
 ## Cẩm nang và góp ý
 
