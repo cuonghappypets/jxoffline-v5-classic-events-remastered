@@ -15,7 +15,7 @@ Bản beta cộng đồng hiện tại của **JxCER — JXOffline Classic Event
 - [Beta 5.1 — bản trước](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/tag/v1.1.0-beta.5.1): bước trung gian khi đang dùng Beta 5.
 - [Beta 5 — bản lưu trữ có chỉnh tỷ lệ drop](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/tag/v1.1.0-beta.5): cũng là bước trung gian nếu đang dùng Beta 4.
 
-Chỉ cần một gói phù hợp. Không tải mục **Source code (zip)** của GitHub để cài addon. Giải nén vào thư mục riêng, không giải nén đè trực tiếp vào game. Nếu dùng gói Update, đọc README.md trong gói, sao lưu và đối chiếu PRE.sha256 trước khi chép. Nếu không chắc đang dùng đúng Beta 5.1 hoặc đã có mod riêng, dừng để đối chiếu.
+Chỉ cần một gói phù hợp. Không tải mục **Source code (zip)** của GitHub để cài addon. Giải nén vào thư mục riêng, không giải nén đè trực tiếp vào game. Nếu dùng gói Update từ Beta 5.1, đọc README.md trong gói, sao lưu và đối chiếu cả BASELINE.sha256 lẫn PRE.sha256 trước khi chép. Nếu không chắc đang dùng đúng Beta 5.1 hoặc đã có mod riêng, dừng để đối chiếu.
 
 **Trước khi nâng cấp từ Beta 5:** nếu từng chỉnh drop, khôi phục mặc định 2% – 5% và xác nhận trong menu cũ. Beta 5.1 không tự thay đổi cấu hình đã lưu.
 
@@ -68,7 +68,9 @@ Beta 5.2: **Phân trang danh sách sự kiện bên trong từng mùa/Kỳ duyê
 
 Kế thừa Beta 5 — Item Quality of Life Update: sửa 12 vật phẩm thiếu hình ảnh, chuẩn hóa xếp chồng 25 ID và biên tập 115 mô tả. STT trong Lệnh bài trùng với cẩm nang online; ID kỹ thuật không đổi. Đào Vạn Thọ (STT 09, ID #15) và các sự kiện đặc thù giữ cơ chế riêng.
 
-Chọn đúng gói Update theo phiên bản đang chơi. Dừng GameServer, sao lưu, kiểm tra PRE.sha256 và NEW_PATHS.txt; nếu lệch thì dừng. Chép gộp server1 và Client, không chép rollback. Đối chiếu BASELINE.sha256 khi cần, kiểm PRE của cả hai phía. Kiểm tra POST.sha256 rồi khởi động. Beta 4 bổ sung các bãi luyện công cấp cao, trong đó có Tu Luyện Cốc 90–180, và chỉnh tỷ lệ mặc định xuống 2% ở nhóm thấp và 5% ở nhóm cao (90/110/119 theo file drop), mỗi lượt trúng rơi một món. Điều kiện riêng và các nguồn rơi đặc thù vẫn giữ nguyên.
+Chọn đúng gói Update theo phiên bản đang chơi. Với Update Beta 5.1 → 5.2, dừng GameServer, sao lưu và đối chiếu BASELINE.sha256 (288 file) cùng PRE.sha256 (17 file) trên cả Server và Client; NEW_PATHS.txt rỗng. Nếu có bất kỳ checksum nào khác, dừng để đối chiếu. Chép gộp 11 file Server và 6 file Client ở chế độ Binary, không chép thư mục rollback. Kiểm POST.sha256 trước khi khởi động lại. Với các gói cũ hơn, thực hiện theo manifest và hướng dẫn của chính gói đó.
+
+Beta 4 bổ sung các bãi luyện công cấp cao, trong đó có Tu Luyện Cốc 90–180, và chỉnh tỷ lệ mặc định xuống 2% ở nhóm thấp và 5% ở nhóm cao (90/110/119 theo file drop), mỗi lượt trúng rơi một món. Điều kiện riêng và các nguồn rơi đặc thù vẫn giữ nguyên.
 
 Nhằm bảo toàn trải nghiệm các sự kiện cổ điển của Võ Lâm Truyền Kỳ, từ Beta 5.1 JxCER ngừng cung cấp và hỗ trợ tính năng tùy chỉnh tỷ lệ rơi vật phẩm sự kiện trong menu công cộng. Anh em có nhu cầu sử dụng tính năng này vẫn có thể tải [Beta 5](https://github.com/cuonghappypets/jxoffline-v5-classic-events-remastered/releases/tag/v1.1.0-beta.5); tính năng sẽ không còn được duy trì, sửa lỗi hoặc cập nhật trong các phiên bản tiếp theo.
 
@@ -88,7 +90,11 @@ Beta 5 đã chơi thử đại diện: Hồng Bảo Rương hiển thị và gom
 
 ## 6. Nếu gặp lỗi hoặc muốn gỡ addon
 
-Quay về đúng Beta 5.1: dừng game/server, kiểm POST.sha256 và khôi phục 17 file trong rollback, kiểm PRE.sha256. NEW_PATHS rỗng; không xóa file. Nếu tiếp tục quay về Beta 5: tắt Fix Bug Auto, xác nhận OFF, thu nhặt/mở hết hộp thử nghiệm 30642 hợp lệ qua game. Nếu còn hộp bị khóa, dừng và giữ bản sao để kiểm tra. Dừng server, kiểm POST.sha256; chép rollback đúng đường dẫn và chỉ bỏ hai file mới trong NEW_PATHS.txt nếu đúng checksum và không tồn tại trước khi cài. Kiểm PRE.sha256. Khôi phục file không hoàn tác dữ liệu nhân vật; không hạ cấp bảng stack nếu còn chồng vật phẩm không tương thích. Không sửa DB thủ công. [Gửi góp ý](REPORT_BUG.md).
+**Beta 5.2 → Beta 5.1:** dừng game/server, kiểm POST.sha256 của gói Update 5.2 và khôi phục 17 file trong rollback, kiểm PRE.sha256 của cùng gói. NEW_PATHS.txt rỗng; không xóa file.
+
+**Beta 5.1 → Beta 5 (chỉ khi cần hạ cấp thêm):** dùng riêng gói Update từ Beta 5 lên Beta 5.1. Trước khi dừng server, tắt Fix Bug Auto, xác nhận OFF, thu nhặt/mở hết hộp thử nghiệm 30642 hợp lệ qua game. Nếu còn hộp bị khóa, dừng và giữ bản sao để kiểm tra. Dừng server, kiểm POST.sha256 của gói 5.1; chép rollback đúng đường dẫn và chỉ bỏ hai file mới trong NEW_PATHS.txt của gói 5.1 nếu đúng checksum và không tồn tại trước khi cài. Kiểm PRE.sha256 của gói 5.1.
+
+Nếu cài bằng Full, dùng bản sao lưu file đích trước khi cài để khôi phục. Khôi phục file không hoàn tác dữ liệu nhân vật; không hạ cấp bảng stack nếu còn chồng vật phẩm không tương thích. Không sửa DB thủ công. [Gửi góp ý](REPORT_BUG.md).
 
 ## Kiểm tra file tải (không bắt buộc)
 
